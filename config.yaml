@@ -1,0 +1,126 @@
+# הגדרות חיפוש למערכת המודיעין
+
+# מילות מפתח ראשיות
+keywords:
+  primary:
+    - "modular backpack"
+    - "backpacking gear"
+    - "trekking backpack"
+    - "travel backpack"
+    - "hiking pack"
+    - "modular luggage"
+    - "backpack organization"
+    - "pack system"
+
+  competitors:
+    - "Osprey"
+    - "Gregory"
+    - "Deuter"
+    - "Arc'teryx"
+    - "Hyperlite Mountain Gear"
+    - "Gossamer Gear"
+    - "Granite Gear"
+    - "Mystery Ranch"
+
+  technologies:
+    - "MOLLE system"
+    - "modular attachment"
+    - "quick release"
+    - "attachment system"
+    - "backpack innovation"
+
+# מקורות חדשות
+news_sources:
+  - "outdoorgearlab.com"
+  - "switchbacktravel.com"
+  - "cleverhiker.com"
+  - "outdoors.org"
+  - "backpacker.com"
+  - "adventure-journal.com"
+
+# תתי-רדיטים רלוונטיים
+reddit:
+  subreddits:
+    - "backpacking"
+    - "Ultralight"
+    - "onebag"
+    - "CampingGear"
+    - "WildernessBackpacking"
+    - "hiking"
+    - "travel"
+
+  # חפש פוסטים עם מילות מפתח אלה
+  search_terms:
+    - "backpack review"
+    - "backpack recommendation"
+    - "pack organization"
+    - "backpack problems"
+    - "pack frustrated"
+    - "best backpack"
+    - "modular"
+
+# פלטפורמות מימון המונים
+crowdfunding:
+  platforms:
+    - kickstarter
+    - indiegogo
+
+  categories:
+    - "travel"
+    - "bags"
+    - "outdoor"
+    - "innovation"
+
+# אתרי מתחרים
+competitor_sites:
+  - url: "https://www.osprey.com"
+    name: "Osprey"
+    pages:
+      - "/products"
+      - "/stories/new-products"
+
+  - url: "https://www.gregorypacks.com"
+    name: "Gregory"
+    pages:
+      - "/backpacks"
+
+  - url: "https://www.deuter.com"
+    name: "Deuter"
+    pages:
+      - "/products/backpacks"
+
+# הגדרות סינון
+filtering:
+  min_relevance_score: 0.6
+  exclude_keywords:
+    - "children"
+    - "kids"
+    - "baby"
+    - "school bag"
+
+  # כמה ימים אחורה לחפש
+  days_back: 7
+
+# הגדרות Notion
+notion:
+  categories:
+    - "Market Research"
+    - "Competitor Product"
+    - "User Feedback"
+    - "Funding/Investment"
+    - "Technology/Patent"
+    - "Industry News"
+
+  sources:
+    - "Google News"
+    - "Reddit"
+    - "Kickstarter"
+    - "Indiegogo"
+    - "Competitor Website"
+    - "Patent Database"
+    - "Industry Publication"
+
+  relevance_levels:
+    - "High"
+    - "Medium"
+    - "Low"
